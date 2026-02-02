@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Valentine</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage" aria-live="polite">
+      <div class="glow"></div>
+      <section class="card" id="question-card" aria-labelledby="question-title">
+        <p class="eyebrow">A tiny question...</p>
+        <h1 id="question-title" class="headline">
+          <span id="name">Prachi</span>,<br />
+          will you be my Valentine?
+        </h1>
+        <p class="subtitle">No pressure. Just butterflies.</p>
+        <div class="actions" id="actions">
+          <button class="btn btn-yes" id="yes-btn" type="button">YES</button>
+          <button class="btn btn-no" id="no-btn" type="button">NO</button>
+        </div>
+        <div class="hint">Tip: the "NO" button is shy.</div>
+      </section>
+
+      <section class="card yay hidden" id="yay-card" aria-labelledby="yay-title">
+        <h2 id="yay-title" class="yay-title">YAY!!!</h2>
+        <p class="yay-sub">Best decision ever</p>
+        <div class="love-window gif-embed" aria-label="A happy surprise">
+          <div
+            class="tenor-gif-embed"
+            data-postid="14751159"
+            data-share-method="host"
+            data-aspect-ratio="1.77778"
+            data-width="100%"
+          >
+            <a href="https://tenor.com/view/celebrate-party-the-office-kevin-gif-14751159">Celebrate Party GIF</a>
+            from
+            <a href="https://tenor.com/search/celebrate-gifs">Celebrate GIFs</a>
+          </div>
+        </div>
+        <p class="love-note">Good decision, you are so lucky</p>
+        <button class="btn btn-secondary" id="reset-btn" type="button">
+          Ask again
+        </button>
+      </section>
+    </main>
+
+    <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+    <script async src="https://tenor.com/embed.js"></script>
+  </body>
+</html>
